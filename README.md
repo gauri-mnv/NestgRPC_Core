@@ -115,8 +115,6 @@ npm run start:dev
 ![Postman](https://i.ibb.co/tM2RdYc3/Screenshot-from-2026-04-07-15-11-37.png)
 
 
-![Postman](https://i.ibb.co/WWJfhKXZ/Screenshot-from-2026-04-07-15-27-30.png)
-
 
 
 
